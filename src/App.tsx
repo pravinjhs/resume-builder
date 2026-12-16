@@ -24,6 +24,18 @@ const setMeta = (name: string, content: string, attr = "name") => {
   tag.setAttribute("content", content);
 };
 
+const setCanonical = (href: string) => {
+  let tag = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+
+  if (!tag) {
+    tag = document.createElement("link");
+    tag.setAttribute("rel", "canonical");
+    document.head.appendChild(tag);
+  }
+
+  tag.setAttribute("href", href);
+};
+
 const setJsonLd = (data: Record<string, any>) => {
   let script = document.querySelector(
     'script[data-seo="resume-schema"]'
@@ -84,7 +96,7 @@ export const ResumeViewer: React.FC = () => {
     setMeta("author", personName);
 
     const canonicalUrl = `https://pravinjhs.github.io/resume-builder/resume?resume=${selectedProfile}`;
-    setMeta("canonical", canonicalUrl, "rel");
+    setCanonical(canonicalUrl);
     setMeta("og:title", pageTitle, "property");
     setMeta("og:description", description, "property");
     setMeta("og:url", canonicalUrl, "property");
