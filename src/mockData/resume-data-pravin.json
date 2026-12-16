@@ -44,7 +44,7 @@
     },
     {
       "category": "Backend & Cloud APIs",
-      "skills": "Node.js, Express.js, Next.js, Java, GraphQL, REST APIs, Spring Boot(Basics)"
+      "skills": "Java, Spring Boot, Micro Services, GraphQL, REST APIs, Node.js, Express.js, Next.js"
     },
     {
       "category": "Testing & Build",
@@ -52,7 +52,7 @@
     },
     {
       "category": "Cloud, DevOps & Observability",
-      "skills": "AWS, GCP, Jenkins, Git, Github, Gitlab CI/CD Pipelines, Docker, Splunk, Datadog, Kibana, Scribe, PagerDuty"
+      "skills": "AWS, GCP, Jenkins, Git, Github, Gitlab CI/CD Pipelines, Jenkins, Docker, Splunk, Datadog, Kibana, Scribe, PagerDuty"
     },
     {
       "category": "Design & Accessibility",
@@ -78,7 +78,7 @@
             "<strong>Direct-to-Collection & Shared UI Architecture:</strong> Developed a two-step Project and Collection picker workflow to streamline multi-collection item saving while eliminating duplicate UI maintenance through shared quote card components, core design system primitives, and full localization support.",
             "<strong>Agent Co-Browse Integration & Safe Rollouts:</strong> Enabled agent-assisted quote creation via a secure cross-window messaging bridge between embedded storefront views and internal sales panels, executing zero-downtime production rollouts using dual-layer feature flags and persisted GraphQL operations."
           ],
-          "techStack": "ReactJS, Next.js, GraphQL, TypeScript, JavaScript, Redux, HTML5, CSS3, Figma, Github, JIRA, GCP Cloud, Scribe Events tracking,"
+          "techStack": "ReactJS, Java, Spring Boot, GraphQL, TypeScript, JavaScript, Redux, HTML5, CSS3, Figma, Github, JIRA, GCP Cloud, Scribe Events tracking,"
         }
       ]
     },
@@ -96,7 +96,7 @@
             "Drove compliance with WCAG accessibility standards and enterprise localization initiatives using Transifex, enabling inclusive user experiences and multilingual support across international markets.",
             "Collaborated with cross-functional teams to deliver scalable microservice-driven solutions, mentor engineers, conduct architecture reviews, and promote engineering best practices across the organization."
           ],
-          "techStack": "ReactJS, TypeScript, JavaScript, Redux Toolkit, Express.js, HTML5/CSS3, Figma, WCAG Standard, GitLab CI/CD, JIRA, Splunk, AWS Infrastructure, Global Design System(GDS), PagerDuty."
+          "techStack": "ReactJS, Java, Spring Boot, TypeScript, JavaScript, Redux, HTML5/CSS3, Figma, WCAG Standard, Splunk, AWS Infrastructure, Global Design System(GDS), PagerDuty."
         }
       ]
     },
