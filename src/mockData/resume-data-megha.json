@@ -22,16 +22,28 @@
   ],
   "technicalSkills": [
     {
-      "category": "Cloud, DevOps & Observability",
-      "skills": "AWS, GCP, Jenkins, GitLab CI/CD Pipelines, Docker Containerization, Logging & Monitoring (Splunk), PagerDuty Incident Management"
+      "category": "Database",
+      "skills": "SAP HANA"
     },
     {
-      "category": "Core Competencies",
-      "skills": "Frontend Architecture, Performance Optimization, Debugging, Root Cause Analysis, Agile Development, Code Review, Technical Documentation and Design, Mentorship, Leadership, Collaboration with designers, product managers, and other developers to deliver high-quality applications"
+      "category": "Query Language",
+      "skills": "SQL, SQLScript"
     },
     {
-      "category": "Other Skills",
-      "skills": "Python, Python automation, PQ/SQL, Postgresql, No-SQL, Linux, Perl, Shell Scripting"
+      "category": "Tools",
+      "skills": "SAP HANA Studio, SAP HANA Cockpit"
+    },
+    {
+      "category": "Concepts",
+      "skills": "Tables, Views, Joins, Indexes"
+    },
+    {
+      "category": "Development",
+      "skills": "Calculation Views, Stored Procedures"
+    },
+    {
+      "category": "Other",
+      "skills": "Data Validation, Debugging, Query Optimization"
     }
   ],
   "professionalExperience": [
