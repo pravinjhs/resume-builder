@@ -49,6 +49,19 @@
       "duration": "Jul 2024 — Present",
       "projects": [
         {
+          "title": "SAP HANA Database Management and Reporting",
+          "bullets": [
+            "Worked on a learning-based SAP HANA database project focused on database operations, SQL queries, data retrieval, and reporting.",
+            "Practised writing SQL queries to retrieve and manipulate database records.",
+            "Worked with different types of SQL joins and subqueries.",
+            "Created database tables and views.",
+            "Explored SAP HANA Calculation Views and data modelling.",
+            "Practised SQLScript and stored procedures.",
+            "Performed data validation and query troubleshooting."
+          ],
+          "techStack": "SAP HANA, SQL, SQLScript, Data Validation, Debugging, Query Optimization, Git, JIRA, Linux, Unix, Ansible, terraform, CI/CD Pipelines, GCP, Jenkins"
+        },
+        {
           "title": "SAP Internal web app",
           "bullets": [
             "SAP Core Integration: Bridges SAP S/4HANA enterprise data with web apps using optimized CDS views.",
