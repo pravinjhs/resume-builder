@@ -68,12 +68,17 @@ export const ResumeViewer: React.FC = () => {
       .join(" | ");
 
     const pageTitle = `${personName} | ${headline}`;
+    const currentDate = new Date();
+    const day = String(currentDate.getDate()).padStart(2, "0");
+    const month = String(currentDate.getMonth() + 1).padStart(2, "0");
+    const year = String(currentDate.getFullYear()).slice(-2);
+    const firstName = personName.trim().split(/\s+/)[0];
     const description = `${personName} resume, ${headline}. ${resumeData.professionalSummary.slice(
       0,
       180
     )}...`;
 
-    document.title = pageTitle;
+    document.title = `${firstName}-title-${day}-${month}-${year}`;
     setMeta("description", description);
     setMeta("robots", "index,follow,max-image-preview:large");
     setMeta("author", personName);
