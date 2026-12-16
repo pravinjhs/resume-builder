@@ -42,20 +42,20 @@
   ],
   "technicalSkills": [
     {
-      "category": "Frontend Architecture",
-      "skills": "React JS, TypeScript, JavaScript, State Management(Redux Toolkit, Zustand), HTML5/CSS3, Angular, React Native, Tailwind CSS, Micro Frontends, Design Systems, SSR, SSG, ISR"
-    },
-    {
       "category": "Backend & Cloud APIs",
       "skills": "Java, Spring Boot, Micro Services, GraphQL, REST APIs, Node.js, Express.js, Next.js"
     },
     {
-      "category": "Testing & Build",
-      "skills": "Jest, React Testing Library, Webpack, Vite, Rollup, TDD, BDD"
-    },
-    {
       "category": "Cloud, DevOps & Observability",
       "skills": "AWS, GCP, Jenkins, Git, Github, Gitlab CI/CD Pipelines, Jenkins, Docker, Splunk, Datadog, Kibana, Scribe, PagerDuty"
+    },
+    {
+      "category": "Frontend Architecture",
+      "skills": "React JS, TypeScript, JavaScript, State Management(Redux Toolkit, Zustand), HTML5/CSS3, Angular, React Native, Tailwind CSS, Micro Frontends, Design Systems, SSR, SSG, ISR"
+    },
+    {
+      "category": "Testing & Build",
+      "skills": "Jest, React Testing Library, Webpack, Vite, Rollup, TDD, BDD"
     },
     {
       "category": "Design & Accessibility",
