@@ -27,7 +27,8 @@
     "Microservices architecture & distributed systems",
     "Frontend architecture & legacy modernization",
     "Micro-frontends & Module Federation",
-    "React / Next.js & TypeScript platforms",
+    "AWS services (S3, EC2, Lambda, IAM, API Gateway, ECS)",
+    "ReactJS / Next.js & TypeScript platforms",
     "Federated GraphQL & REST orchestration",
     "State management (Redux Toolkit & Zustand)",
     "Design systems, token architecture & theming",
@@ -37,8 +38,7 @@
     "Identity, authentication & access management",
     "Technical governance, reviews & mentoring",
     "AI-assisted delivery & CI/CD governance",
-"Basic knowledge of AWS services (S3, EC2, Lambda, IAM, API Gateway, ECS)",
-"Proficiency with Postman and GIT"
+    "Proficiency with Postman and GIT"
   ],
   "technicalSkills": [
     {
