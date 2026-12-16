@@ -32,6 +32,30 @@
     {
       "category": "Other Skills",
       "skills": "Python, Python automation, PQ/SQL, Postgresql, No-SQL, Linux, Perl, Shell Scripting"
+    },
+    {
+      "category": "Database",
+      "skills": "SAP HANA"
+    },
+    {
+      "category": "Query Language",
+      "skills": "SQL, SQLScript"
+    },
+    {
+      "category": "Tools",
+      "skills": "SAP HANA Studio, SAP HANA Cockpit"
+    },
+    {
+      "category": "Concepts",
+      "skills": "Tables, Views, Joins, Indexes"
+    },
+    {
+      "category": "Development",
+      "skills": "Calculation Views, Stored Procedures"
+    },
+    {
+      "category": "Other",
+      "skills": "Data Validation, Debugging, Query Optimization"
     }
   ],
   "professionalExperience": [
