@@ -22,6 +22,9 @@
     "<strong>AI-Assisted Delivery:</strong> Apply BMAD for spec-first planning and Cursor for context-aware implementation and test iteration; review AI-generated plans and code against the requirements, architecture, and checks before delivery."
   ],
   "architectureAndLeadershipStrengths": [
+    "Java platform architecture",
+    "Spring Boot application development",
+    "Microservices architecture & distributed systems",
     "Frontend architecture & legacy modernization",
     "Micro-frontends & Module Federation",
     "React / Next.js & TypeScript platforms",
