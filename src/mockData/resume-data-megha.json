@@ -21,30 +21,30 @@
     "<strong>SLA & KPI Management:</strong> Guaranteed 100% compliance on critical network capacity and performance reporting across 15 telecom circles for Bharti Airtel at Ericsson by optimizing complex SQL queries and automated Perl reporting scripts."
   ],
   "technicalSkills": [
-  {
-    "category": "Core Competencies",
-    "skills": "Frontend Architecture, Performance Optimization, Debugging, Root Cause Analysis, Agile Development, Code Review, Technical Documentation & Design, Mentorship, Leadership, Cross-Functional Collaboration (Design, Product & Engineering)"
-  },
-  {
-    "category": "Cloud, DevOps & Infrastructure as Code",
-    "skills": "AWS, GCP, Microsoft Azure, Terraform, CloudFormation, Ansible, Docker, Kubernetes, Jenkins, GitLab CI/CD Pipelines, GitHub, GitHub Actions"
-  },
-  {
-    "category": "Observability & Incident Management",
-    "skills": "Splunk, Datadog, Grafana, PagerDuty Incident Management, Logging & Monitoring"
-  },
-  {
-    "category": "Programming & Scripting Languages",
-    "skills": "Python, Python Automation, Go, Java, Perl, Shell Scripting, PowerShell"
-  },
-  {
-    "category": "Databases & Query Languages",
-    "skills": "SQL, SQLScript, PL/SQL, PostgreSQL, SAP HANA, Cassandra DB, Elasticsearch, NoSQL, Query Optimization, Data Validation"
-  },
-  {
-    "category": "Operating Systems & Tools",
-    "skills": "Linux, Git, VS Code, Jira, Confluence, Postman, DBeaver, SAP HANA Studio, SAP HANA Cockpit"
-  }
+    {
+      "category": "Core Competencies",
+      "skills": "Frontend Architecture, Performance Optimization, Debugging, Root Cause Analysis, Agile Development, Code Review, Technical Documentation & Design, Mentorship, Leadership, Cross-Functional Collaboration (Design, Product & Engineering)"
+    },
+    {
+      "category": "Cloud, DevOps & Infrastructure as Code",
+      "skills": "AWS, GCP, Microsoft Azure, Terraform, CloudFormation, Ansible, Docker, Kubernetes, Jenkins, GitLab CI/CD Pipelines, GitHub, GitHub Actions"
+    },
+    {
+      "category": "Observability & Incident Management",
+      "skills": "Splunk, Datadog, Grafana, PagerDuty Incident Management, Logging & Monitoring"
+    },
+    {
+      "category": "Programming & Scripting Languages",
+      "skills": "Python, Python Automation, Go, Java, Perl, Shell Scripting, PowerShell"
+    },
+    {
+      "category": "Databases & Query Languages",
+      "skills": "SQL, SQLScript, PL/SQL, PostgreSQL, SAP HANA, Cassandra DB, Elasticsearch, NoSQL, Query Optimization, Data Validation"
+    },
+    {
+      "category": "Operating Systems & Tools",
+      "skills": "Linux, Git, VS Code, Jira, Confluence, Postman, DBeaver, SAP HANA Studio, SAP HANA Cockpit"
+    }
   ],
   "professionalExperience": [
     {
