@@ -1,9 +1,9 @@
 {
   "name": "Megha Agarwal",
   "headline": {
-    "title": "Senior Consultant",
+    "title": "Senior Devops Engineer",
     "subTitles": "Technical Lead",
-    "tagline": "10+ Years of experience in Leading Scalable Web Application Development"
+    "tagline": "11 Years of experience in Leading Scalable Web Application Development"
   },
   "contact": {
     "mobile": "+91-9910037924",
@@ -31,7 +31,7 @@
     },
     {
       "category": "Programming & Scripting Languages",
-      "skills": "Python, Python Automation, Perl, Shell Scripting, JavaScript, PyTest, Playwright"
+      "skills": "Python, Python Automation, Perl, Shell Scripting, JavaScript, PyTest, Playwright, FastAPI"
     },
     {
       "category": "Databases & Query Languages",
@@ -45,7 +45,7 @@
   "professionalExperience": [
     {
       "company": "HCL Tech, Noida",
-      "roles": "Senior Counsultant",
+      "roles": "Senior Devops and Python Engineer ",
       "duration": "Jul 2024 — Present",
       "projects": [
         {
@@ -59,7 +59,7 @@
             "Practised SQLScript and stored procedures.",
             "Performed data validation and query troubleshooting."
           ],
-          "techStack": "SAP HANA, SQL, SQLScript, Data Validation, Debugging, Query Optimization, Git, JIRA, Linux, Unix, Ansible, terraform, CI/CD Pipelines, GCP, Jenkins"
+          "techStack": "SAP HANA, SQL, SQLScript, Data Validation, Debugging, Query Optimization, Git, JIRA, Linux, Unix, Ansible, Docker, terraform, CI/CD Pipelines, GCP, Jenkins"
         },
         {
           "title": "SAP Internal web app",
@@ -70,7 +70,7 @@
             "Robust CI/CD & Testing: Ensures rapid, high-quality deployments through automated Jenkins pipelines and PyTest suites.",
             "Agile Project Delivery: Streamlines development workflows utilizing Git version control and JIRA task tracking."
           ],
-          "techStack": "PyTest, Docker, SAP S4 Hana, Python Scripting and Automation, CDS, Perl, Git, JIRA, Linux, Unix, Ansible, terraform, CI/CD Pipelines, GCP, Jenkins"
+          "techStack": "PyTest, Playwright, Docker, SAP S4 Hana, Python Scripting and Automation, CDS, Perl, Git, JIRA, Linux, Unix, Ansible, terraform, CI/CD Pipelines, GCP, Jenkins"
         }
       ]
     },
@@ -84,7 +84,7 @@
           "bullets": [
             "Video Storage and Processing Platform (VSPP) is a field-proven solution from MediaKind. It powers a unified solution for cloud DVR, on-demand, and time/place-shifted services"
           ],
-          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Jenkins"
+          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Jenkins, Terraform, CI/CD Pipelines, Ansible , Monitoring and observality, Perl, Docker "
         }
       ]
     },
@@ -100,7 +100,7 @@
             "Designed standard viewing responsive frameworks tailored explicitly to 1ft (mobile), 2ft (desktop), and 10ft (Smart TV) displays ensuring strict interaction alignment.",
             "Re-engineered the cross-team UX Tool from architectural foundations to address deep layout lag; refactored the internal UI Component Selector engine to mimic Chrome Inspector native properties."
           ],
-          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Shell Scripting, Perl Automation"
+          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Unix, SQL, Linux, Shell Scripting, Perl Automation, Putty"
         }
       ]
     },
