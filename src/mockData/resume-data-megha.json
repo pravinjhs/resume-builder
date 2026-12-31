@@ -11,7 +11,7 @@
     "linkedin": "https://www.linkedin.com/in/megha-agarwal2501/",
     "address": "B59 Swastik City, Oppo St Judge School, Jhansi Uttar Pradesh India 284001(U.P)"
   },
-  "professionalSummary": "Senior Consultant with 10+ years of experience in designing, developing, and implementing scalable software solutions across Linux-based environments. Proven expertise in Python development and automation, SQL/PL-SQL, and CI/CD pipeline engineering using GitLab and Jenkins. Strong background in containerization with Docker, infrastructure automation, and production-grade scripting using Python, Shell, and Perl. Adept at collaborating with cross-functional teams to deliver high-quality, secure, and reliable systems while optimizing performance and deployment workflows. Recognized for problem-solving, ownership, and mentoring junior engineers.",
+  "professionalSummary": "Senior Consultant with 11+ years of experience in designing, developing, and implementing scalable software solutions across Linux-based environments. Proven expertise in Python development and automation, SQL/PL-SQL, and CI/CD pipeline engineering using GitLab and Jenkins. Strong background in containerization with Docker, infrastructure automation, and production-grade scripting using Python, Shell, and Perl. Adept at collaborating with cross-functional teams to deliver high-quality, secure, and reliable systems while optimizing performance and deployment workflows. Recognized for problem-solving, ownership, and mentoring junior engineers.",
   "keyAchievements": [
     "<strong>Infrastructure Automation:</strong> Accelerated multi-environment deployment speeds by 35% at HCL Tech by designing and provisioning automated, containerized GCP infrastructure using Terraform, Ansible, and Docker.",
     "<strong>Enterprise Integration:</strong> Enhanced web application responsiveness by 40% at HCL Tech by architecting optimized SAP S/4HANA Core Data Services (CDS) views to seamlessly bridge enterprise backend data with internal web frontends.",
@@ -22,25 +22,25 @@
   ],
   "technicalSkills": [
     {
-      "category": "Core Competencies",
-      "skills": "Architecture, Performance Optimization, Debugging, Root Cause Analysis, Agile Development, Code Review, Technical Documentation & Design, Mentorship, Leadership, Cross-Functional Collaboration (Design, Product & Engineering)"
+      "category": "Programming & Scripting Languages",
+      "skills": "Python, Python Automation, FastAPI, Perl, Shell Scripting, JavaScript, PyTest, Playwright"
     },
     {
       "category": "Cloud, DevOps & Infrastructure as Code",
       "skills": "AWS, GCP, Microsoft Azure, Docker, Kubernetes, Jenkins, Ansible, Terraform, GitLab, CI/CD Pipelines, GitHub, GitHub Actions"
     },
     {
-      "category": "Programming & Scripting Languages",
-      "skills": "Python, Python Automation, Perl, Shell Scripting, JavaScript, PyTest, Playwright, FastAPI"
-    },
-    {
       "category": "Databases & Query Languages",
-      "skills": "SQL, SQLScript, PostgreSQL, SAP HANA, Elasticsearch, NoSQL, Query Optimization, Data Validation"
+      "skills": "SQL, SQLScript, Redis, Kafka, PostgreSQL, SAP HANA, Elasticsearch, NoSQL, Query Optimization"
     },
     {
       "category": "Operating Systems & Tools",
       "skills": "Linux, Unix, Git, VS Code, Jira, Confluence, Postman, SAP HANA Studio, SAP HANA Cockpit"
-    }
+    },
+    {
+      "category": "Other Technical Expertise",
+      "skills": "Architecture, Performance Optimization, Debugging, Root Cause Analysis, Agile Development, Code Review, Technical Documentation & Design, Mentorship, Leadership, Cross-Functional Collaboration"
+    },
   ],
   "professionalExperience": [
     {
@@ -49,28 +49,37 @@
       "duration": "Jul 2024 — Present",
       "projects": [
         {
-          "title": "SAP HANA Database Management and Reporting",
+          "title": "SIL — System Integration Landscape (SAP Internal Tool)",
           "bullets": [
-            "Worked on a learning-based SAP HANA database project focused on database operations, SQL queries, data retrieval, and reporting.",
-            "Practised writing SQL queries to retrieve and manipulate database records.",
-            "Worked with different types of SQL joins and subqueries.",
-            "Created database tables and views.",
-            "Explored SAP HANA Calculation Views and data modelling.",
-            "Practised SQLScript and stored procedures.",
-            "Performed data validation and query troubleshooting."
+            "Engineered a full-stack browser automation platform using Python, Flask, Playwright, and SAPUI5 to automate a 14-step SAP Concur enterprise onboarding workflow (S/4HANA setup, expense forms, policies, and approval workflows) on SAP BTP Kyma.",
+            "Designed and built a Kubernetes job dispatch system (`jobs_service.py`, `jobs_routes.py`, `k8s_client.py`) that offloads automation runs to ephemeral K8s pods, tracking status via pod annotations and passing MFA codes securely through Kubernetes Secrets.",
+            "Developed an end-to-end Jenkins CI/CD integration across backend services and SAPUI5 views (`TriggerJenkins.controller.js`, `TriggerJenkins.view.xml`) to trigger pipelines, poll job status, support parallel runs, and display live stage progress.",
+            "Implemented automated S/4HANA session persistence via GitHub Actions and Playwright (`auth.json` stored as a Kubernetes Secret) and extended JWT authentication to support SAP IAS token validation.",
+            "Migrated the backend from SAP Gardener to SAP BTP Kyma with Istio `Apirule.yaml` and ConfigMap-mounted secrets, built the Concur cleanup endpoint (`/1m1scenario/cleanup`), and authored the OpenAPI/Swagger API documentation."
           ],
-          "techStack": "SAP HANA, SQL, SQLScript, Data Validation, Debugging, Query Optimization, Git, JIRA, Linux, Unix, Ansible, Docker, terraform, CI/CD Pipelines, GCP, Jenkins"
+          "techStack": "Python, Flask, Playwright, JavaScript, SAPUI5, Kubernetes, SAP BTP Kyma, Helm, Docker, GitHub Actions, JWT, IAS, REST APIs, GCP Artifact Registry, PyJWT, OpenAPI, Swagger"
         },
         {
-          "title": "SAP Internal web app",
+          "title": "Ariba Datacenter Provisioning Automation (DC-Automation)",
           "bullets": [
-            "SAP Core Integration: Bridges SAP S/4HANA enterprise data with web apps using optimized CDS views.",
-            "Automated Cloud Infrastructure: Provisions and configures containerized GCP environments using Terraform, Ansible, Docker, and Linux.",
-            "Backend & Automation Logic: Drives high-performance data processing and legacy subsystem tasks via Python and Perl scripting.",
-            "Robust CI/CD & Testing: Ensures rapid, high-quality deployments through automated Jenkins pipelines and PyTest suites.",
-            "Agile Project Delivery: Streamlines development workflows utilizing Git version control and JIRA task tracking."
+            "Developed an end-to-end automation framework to provision new Ariba datacenters on Google Cloud Platform (GCP), orchestrating multi-week manual buildouts through Jenkins pipelines.",
+            "Engineered Python scripts that consume datacenter-specific JSON configurations and render Jinja2 templates to generate Terraform `.tfvars` files, automating multi-site GCP networking (VPC, peering, VPN, BGP, DNS, firewalls, F5 load balancers) and IAM/KMS HSM keyring provisioning.",
+            "Built automated generation of Ariba application configuration files (`roles.cfg`, `tokenmap.cfg`, `cluster.cfg`, `appcounts.cfg`) for 9 core products using `genRolesCfgFromTemplateAndJson.py` and topology-aware `zone_count()` parsing.",
+            "Created 36 cookiecutter JSON input files for the `prodksapub` datacenter covering core Ariba services (Hadoop, HANA, Kafka, Cloudera, Splunk, Redis, PostgreSQL), including KMS vault service account tokenization and sizing updates.",
+            "Fixed instance IPs and host references in Kafka (`kafka_cs`, `kafka_ms`) and CDP Ansible playbooks/roles, and integrated with Ansible Tower for phased multi-stage playbook execution."
           ],
-          "techStack": "PyTest, Playwright, Docker, SAP S4 Hana, Python Scripting and Automation, CDS, Perl, Git, JIRA, Linux, Unix, Ansible, terraform, CI/CD Pipelines, GCP, Jenkins"
+          "techStack": "Python, Terraform, Ansible, Ansible Tower, GCP, Jenkins, Jinja2, JSON, KMS, Git, CI/CD Pipelines"
+        },
+        {
+          "title": "BTP Cost Visibility & Waste Detection Pipeline",
+          "bullets": [
+            "Designed and deployed a FastAPI microservice on SAP BTP Cloud Foundry (`/monthly-usage`, `/subaccount-usage`, `/accounts`) with `X-API-Key` auth and `VCAP_SERVICES` credential injection to feed usage and cost data to Databricks.",
+            "Engineered a headless Playwright + Chromium automation pipeline to navigate SAP Fiori (ICM), apply Global Account and date-range filters, handle warning dialogs, and export internal Excel cost reports without a public API.",
+            "Solved SAP 2FA and device-trust persistence in headless cloud tasks by storing full browser `storage_state()` (cookies, localStorage, and sessionStorage) in S3 and restoring it prior to execution.",
+            "Built a data processing pipeline (`upload.py`) and daily GitHub Actions CI/CD workflows (plus a 5-minute cron session-keepalive job) to deploy to Cloud Foundry, split `.xlsx` reports by month, and upload them to S3.",
+            "Integrated SAP BTP CIS and Usage Data Management APIs with OAuth2, retry logic (429/500/timeouts), and `ThreadPoolExecutor` parallel fan-out across 71 subaccounts, alongside SAP AI Core for OpenAI-compatible LLM capabilities."
+          ],
+          "techStack": "Python, FastAPI, Pydantic, Playwright, Chromium, SAP BTP Cloud Foundry, S3 Object Store, GitHub Actions, OAuth2, REST APIs, SAP BTP CIS, Usage Data Management API, SAP AI Core, Databricks, Excel (.xlsx), Shell Scripting"
         }
       ]
     },
