@@ -9,7 +9,7 @@
     "mobile": "+91-9910037924",
     "email": "meghaagrawal0426@gmail.com",
     "linkedin": "https://www.linkedin.com/in/megha-agarwal2501/",
-    "address": "B59 Swastik City, Oppo St Judge School, Jhansi Uttar Pradesh India 284001(U.P)"
+    "address": "B59 Swastik City, Opp. St. Jude's School, Jhansi, Uttar Pradesh, India 284001"
   },
   "professionalSummary": "Senior Consultant with 11+ years of experience in designing, developing, and implementing scalable software solutions across Linux-based environments. Proven expertise in Python development and automation, SQL/PL-SQL, and CI/CD pipeline engineering using GitLab and Jenkins. Strong background in containerization with Docker, infrastructure automation, and production-grade scripting using Python, Shell, and Perl. Adept at collaborating with cross-functional teams to deliver high-quality, secure, and reliable systems while optimizing performance and deployment workflows. Recognized for problem-solving, ownership, and mentoring junior engineers.",
   "keyAchievements": [
@@ -38,17 +38,17 @@
     },
     {
       "category": "Operating Systems & Tools",
-      "skills": "Linux, Unix, Git, VS Code, Jira, Confluence, Postman, SAP HANA Studio, SAP HANA Cockpit"
+      "skills": "Linux, Unix, Git, VS Code, JIRA, Confluence, Postman, SAP HANA Studio, SAP HANA Cockpit"
     },
     {
       "category": "Other Technical Expertise",
       "skills": "Architecture, Performance Optimization, Debugging, Root Cause Analysis, Agile Development, Code Review, Technical Documentation & Design, Mentorship, Leadership, Cross-Functional Collaboration"
-    },
+    }
   ],
   "professionalExperience": [
     {
       "company": "HCL Tech, Noida",
-      "roles": "Senior Devops and Python Engineer ",
+      "roles": "Senior DevOps and Python Engineer",
       "duration": "Jul 2024 — Present",
       "projects": [
         {
@@ -92,11 +92,11 @@
       "duration": "Aug 2022 — Jul 2024",
       "projects": [
         {
-          "title": "VSPP - Mediakind",
+          "title": "VSPP - MediaKind",
           "bullets": [
-            "Video Storage and Processing Platform (VSPP) is a field-proven solution from MediaKind. It powers a unified solution for cloud DVR, on-demand, and time/place-shifted services"
+            "Video Storage and Processing Platform (VSPP) is a field-proven solution from MediaKind powering a unified platform for cloud DVR, on-demand, and time/place-shifted services."
           ],
-          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Jenkins, Terraform, CI/CD Pipelines, Ansible , Monitoring and observality, Perl, Docker "
+          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Jenkins, Terraform, CI/CD Pipelines, Ansible, Monitoring and Observability, Perl"
         }
       ]
     },
@@ -106,29 +106,29 @@
       "duration": "Apr 2021 — Aug 2022",
       "projects": [
         {
-          "title": "Money Pass - Report Geneation",
+          "title": "MoneyPass - Report Generation",
           "bullets": [
             "Developed converged multiscreen ecosystem players linking Pay TV architectures with modern Over-The-Top (OTT) cross-platform delivery models.",
             "Designed standard viewing responsive frameworks tailored explicitly to 1ft (mobile), 2ft (desktop), and 10ft (Smart TV) displays ensuring strict interaction alignment.",
             "Re-engineered the cross-team UX Tool from architectural foundations to address deep layout lag; refactored the internal UI Component Selector engine to mimic Chrome Inspector native properties."
           ],
-          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Unix, SQL, Linux, Shell Scripting, Perl Automation, Putty"
+          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Unix, SQL, Linux, Shell Scripting, Perl Automation, PuTTY"
         }
       ]
     },
     {
-      "company": "Genpact - HeadStrong Capital Market, Noida",
+      "company": "Genpact - Headstrong Capital Markets, Noida",
       "roles": "Consultant",
       "duration": "Oct 2019 — Apr 2021",
       "projects": [
         {
           "title": "Morgan Stanley - Pipeline in P2 and FID1",
           "bullets": [
-            "Experienced professional with diversified experience as a product developer in reference data vendor management, capital market, and investment banking and worked with big industry leaders like Morgan Stanley, and GE Capital Market.",
-            "Released and deliver possible business solutions under Agile methodologies.",
-            "Worked for Equity, Options, and stock markets like Funds, Rights, and warrants through pipelines."
+            "Delivered reference data vendor management and capital markets solutions for industry leaders including Morgan Stanley and GE Capital Markets.",
+            "Released and delivered scalable business solutions under Agile methodologies.",
+            "Built and maintained data pipelines supporting equity, options, and stock markets including funds, rights, and warrants."
           ],
-          "techStack": "Unix, Sybase, Oracle, Python, shell scripting, and tools like Jira, GIT, Autosys, Putty."
+          "techStack": "Unix, Sybase, Oracle, Python, Shell Scripting, JIRA, Git, AutoSys, PuTTY"
         }
       ]
     },
@@ -140,10 +140,10 @@
         {
           "title": "Elan - Report Generation",
           "bullets": [
-            "Develop new or modify existing Perl programs to load data from the source and create study-specific datasets/extracts.",
-            "Doing Analysis at the Granular level for their impact Analysis.",
-            "Interacting extensively with onshore counterparts on requirement gathering, analysis, and documentation.",
-            "Analyzing raw data, drawing conclusions & developing recommendations and Co-coordinating with other support teams: Development, Operations, QA."
+            "Developed and modified Perl programs to load data from source systems and generate study-specific datasets and extracts.",
+            "Conducted granular-level impact analysis for data and reporting changes.",
+            "Collaborated extensively with onshore counterparts on requirement gathering, analysis, and documentation.",
+            "Analyzed raw data, developed recommendations, and coordinated with Development, Operations, and QA support teams."
           ],
           "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Shell Scripting, Perl Automation"
         }
@@ -155,27 +155,28 @@
       "duration": "Oct 2015 — Oct 2018",
       "projects": [
         {
-          "title": "Tiger(Charging System), Testra",
+          "title": "Tiger (Charging System), Telstra",
           "bullets": [
-            "Application tool used to monitor health check of IN network in Malaysia(UMOBILE) and Australia(Telestra).In-house automation, Automation of reports using Perl Scripting. Handling the development and maintenance phase of projects."
-          ]
+            "Monitored the health check of IN networks in Malaysia (U Mobile) and Australia (Telstra), built in-house report automation using Perl scripting, and handled project development and maintenance."
+          ],
+          "techStack": "Perl Scripting, Linux, Unix, Network Monitoring, Report Automation"
         },
         {
           "title": "Bharti Airtel, India",
           "bullets": [
-            "Responsible for delivering Overall signed KPIs(CBS-Capacity Backup  Report and MAPA- Management Accounting and Performance Analysis) for 15 circles.",
-            "Executing SQL queries to retrieve additional information from the databases and sometimes updating/correcting data as per the client's requirement.",
-            "Working in data research, analysis, management, data processing, error checking and correction, and in the form of Network Performance and Operations.",
-            "Working in escalation handling for the prime client Bharti which included activities related to reporting issues."
+            "Responsible for delivering signed-off KPIs (CBS - Capacity Backup Report and MAPA - Management Accounting and Performance Analysis) across 15 circles.",
+            "Executed SQL queries to retrieve additional information from databases and updated/corrected data as per client requirements.",
+            "Performed data research, analysis, management, processing, error checking, and correction for Network Performance and Operations.",
+            "Handled escalations for Bharti Airtel regarding reporting and operational issues."
           ],
-          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Shell Scripting, Perl Automation"
+          "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Shell Scripting, Perl Automation, SQL"
         }
       ]
     }
   ],
   "education": [
     {
-      "degree": "Bachelor's degree B.E, Computer Science",
+      "degree": "Bachelor of Engineering (B.E.), Computer Science",
       "school": "Lakshmi Narain College of Technology, Bhopal, MP",
       "duration": "2011 — 2015"
     }
