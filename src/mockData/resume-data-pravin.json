@@ -22,23 +22,22 @@
     "<strong>AI-Assisted Delivery:</strong> Apply BMAD for spec-first planning and Cursor for context-aware implementation and test iteration; review AI-generated plans and code against the requirements, architecture, and checks before delivery."
   ],
   "architectureAndLeadershipStrengths": [
-    "Java platform architecture",
-    "Spring Boot application development",
-    "Microservices architecture & distributed systems",
-    "Frontend architecture & legacy modernization",
+    "Java architecture",
+    "Spring Boot development",
     "Micro-frontends & Module Federation",
-    "AWS services (S3, EC2, Lambda, IAM, API Gateway, ECS)",
-    "ReactJS / Next.js & TypeScript platforms",
-    "Federated GraphQL & REST orchestration",
-    "State management (Redux Toolkit & Zustand)",
-    "Design systems, token architecture & theming",
-    "Performance, resilience & Core Web Vitals",
-    "Testing, profiling & debugging standards",
-    "Accessibility (WCAG 2.1 / ARIA) & localization",
-    "Identity, authentication & access management",
-    "Technical governance, reviews & mentoring",
-    "AI-assisted delivery & CI/CD governance",
-    "Proficiency with Postman and GIT"
+    "Frontend architecture & modernization",
+    "Microservices architecture",
+    "AWS cloud services",
+    "React, Next.js & TypeScript",
+    "GraphQL & REST APIs",
+    "State management (Redux, Zustand)",
+    "Design systems & theming",
+    "Web performance & Core Web Vitals",
+    "Testing & debugging",
+    "Accessibility (WCAG) & localization",
+    "Authentication & identity",
+    "Code reviews & mentoring",
+    "AI-assisted development & CI/CD"
   ],
   "technicalSkills": [
     {
