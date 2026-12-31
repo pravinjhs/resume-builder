@@ -1,9 +1,9 @@
 {
   "name": "Megha Agarwal",
   "headline": {
-    "title": "Senior Devops Engineer",
+    "title": "Senior Software Engineer",
     "subTitles": "Technical Lead",
-    "tagline": "11 Years of experience in Leading Scalable Web Application Development"
+    "tagline": "11+ Years of Experience in Full-Stack, Automation, Cloud Infrastructure & Enterprise Web Development"
   },
   "contact": {
     "mobile": "+91-9910037924",
@@ -13,8 +13,11 @@
   },
   "professionalSummary": "Senior Consultant with 11+ years of experience in designing, developing, and implementing scalable software solutions across Linux-based environments. Proven expertise in Python development and automation, SQL/PL-SQL, and CI/CD pipeline engineering using GitLab and Jenkins. Strong background in containerization with Docker, infrastructure automation, and production-grade scripting using Python, Shell, and Perl. Adept at collaborating with cross-functional teams to deliver high-quality, secure, and reliable systems while optimizing performance and deployment workflows. Recognized for problem-solving, ownership, and mentoring junior engineers.",
   "keyAchievements": [
-    "<strong>Infrastructure Automation:</strong> Accelerated multi-environment deployment speeds by 35% at HCL Tech by designing and provisioning automated, containerized GCP infrastructure using Terraform, Ansible, and Docker.",
-    "<strong>Enterprise Integration:</strong> Enhanced web application responsiveness by 40% at HCL Tech by architecting optimized SAP S/4HANA Core Data Services (CDS) views to seamlessly bridge enterprise backend data with internal web frontends.",
+    "<strong>Full-Stack Automation & Onboarding:</strong> Replaced weeks of manual SAP Concur setup by engineering a full-stack browser automation platform (Python, Flask, Playwright, SAPUI5) on SAP BTP Kyma, automating a 14-step enterprise onboarding workflow including S/4HANA setup, policies, and approval flows.",
+    "<strong>Kubernetes & CI/CD Orchestration:</strong> Enabled isolated, parallel customer onboarding runs by building a Kubernetes job dispatch system with ephemeral pods and Secrets-based MFA passing, alongside an end-to-end Jenkins integration across backend APIs and SAPUI5 dashboards.",
+    "<strong>Cloud Migration & Session Persistence:</strong> Led the backend migration from SAP Gardener to SAP BTP Kyma using Istio APIRule and ConfigMap-mounted secrets, while automating S/4HANA browser session persistence (`auth.json` K8s Secret) via GitHub Actions and Playwright.",
+    "<strong>Datacenter Provisioning Automation:</strong> Reduced multi-week Ariba datacenter buildouts on GCP to orchestrated Jenkins pipelines by building Python/Jinja2 automation to generate Terraform `.tfvars`, provision multi-site networking and KMS HSM keyrings, and author topology-aware `appcounts.cfg` files across 9 core products.",
+    "<strong>Headless BTP Cost Visibility Pipeline:</strong> Delivered automated usage and cost data from 71 subaccounts to Databricks by deploying a FastAPI microservice on SAP BTP Cloud Foundry, solving SAP 2FA persistence via S3 browser `storage_state()`, and scheduling daily GitHub Actions pipelines with a 5-minute session-keepalive cron.",
     "<strong>Rendering Optimization:</strong> Eliminated deep layout lag at Fiserv by re-engineering a cross-team UX Tool from its architectural foundations, refactoring the internal UI Component Selector engine to mimic native Chrome Inspector performance.",
     "<strong>Data Pipeline Scalability:</strong> Spearheaded Agile product delivery for Morgan Stanley's reference data systems at Genpact, successfully processing high-volume transactional data pipelines for complex equity, options, and stock markets.",
     "<strong>Test & Pipeline Efficiency:</strong> Reduced test execution cycles by 30% at Tech Mahindra by building modular Python automated testing frameworks and migrating legacy test beds into isolated Docker containers.",
