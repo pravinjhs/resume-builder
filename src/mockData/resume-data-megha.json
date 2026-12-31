@@ -48,14 +48,14 @@
       "duration": "Jul 2024 — Present",
       "projects": [
         {
-          "title": "SIL — System Integration Landscape (SAP Internal Tool)",
+          "title": "SAP BTP Automation & Cost Visibility Platform (SIL & Waste Detection)",
           "bullets": [
-            "Engineered a full-stack browser automation platform using Python, Flask, Playwright, and SAPUI5 to automate a 14-step SAP Concur enterprise onboarding workflow on SAP BTP Kyma.",
-            "Designed a Kubernetes job dispatch system (`jobs_service.py`, `jobs_routes.py`, `k8s_client.py`) that offloads runs to ephemeral K8s pods, tracking status via annotations and passing MFA codes through Kubernetes Secrets.",
-            "Developed an end-to-end Jenkins CI/CD integration across backend services and SAPUI5 views to trigger pipelines, poll status, support parallel runs, and display live stage progress.",
-            "Migrated the backend from SAP Gardener to SAP BTP Kyma with Istio `Apirule.yaml`, automated S/4HANA session persistence (`auth.json` K8s Secret), extended JWT auth for SAP IAS, and authored OpenAPI/Swagger documentation."
+            "Engineered full-stack and headless browser automation platforms using Python, Flask, FastAPI, Playwright, and SAPUI5 to automate a 14-step SAP Concur onboarding workflow on SAP BTP Kyma and export internal SAP Fiori (ICM) cost reports without a public API.",
+            "Designed a Kubernetes job dispatch system (`jobs_service.py`, `jobs_routes.py`, `k8s_client.py`) offloading runs to ephemeral K8s pods with Secrets-based MFA passing, alongside a FastAPI microservice on SAP BTP Cloud Foundry feeding usage data to Databricks.",
+            "Solved headless session and 2FA persistence by automating S/4HANA `auth.json` storage as a K8s Secret and storing browser `storage_state()` in S3, maintained by GitHub Actions CI/CD pipelines and a 5-minute session-keepalive cron job.",
+            "Migrated backends from SAP Gardener to SAP BTP Kyma (Istio `Apirule.yaml`), integrated Jenkins CI/CD live stage tracking in SAPUI5, extended JWT auth for SAP IAS, and connected SAP BTP CIS/Usage APIs across 71 subaccounts with SAP AI Core."
           ],
-          "techStack": "Python, Flask, Playwright, JavaScript, SAPUI5, Kubernetes, SAP BTP Kyma, Helm, Docker, GitHub Actions, JWT, IAS, REST APIs, GCP Artifact Registry, PyJWT, OpenAPI, Swagger"
+          "techStack": "Python, Flask, FastAPI, Playwright, Chromium, JavaScript, SAPUI5, Kubernetes, SAP BTP Kyma, SAP BTP Cloud Foundry, Helm, Docker, S3 Object Store, GitHub Actions, Jenkins, JWT, IAS, OAuth2, REST APIs, SAP AI Core, Databricks, OpenAPI, Swagger"
         },
         {
           "title": "Ariba Datacenter Provisioning Automation (DC-Automation)",
@@ -66,16 +66,6 @@
             "Created 36 cookiecutter JSON input files for the `prodksapub` datacenter covering core services (Hadoop, HANA, Kafka, Cloudera, Splunk, Redis, PostgreSQL) and fixed Ansible playbooks integrated with Ansible Tower."
           ],
           "techStack": "Python, Terraform, Ansible, Ansible Tower, GCP, Jenkins, Jinja2, JSON, KMS, Git, CI/CD Pipelines"
-        },
-        {
-          "title": "BTP Cost Visibility & Waste Detection Pipeline",
-          "bullets": [
-            "Designed and deployed a FastAPI microservice on SAP BTP Cloud Foundry with `X-API-Key` auth and `VCAP_SERVICES` injection to feed usage and cost data to Databricks.",
-            "Engineered a headless Playwright + Chromium pipeline to navigate SAP Fiori (ICM), apply filters, handle dialogs, and export internal Excel cost reports without a public API.",
-            "Solved SAP 2FA and device-trust persistence in headless cloud tasks by storing full browser `storage_state()` in S3 and restoring it prior to execution.",
-            "Built daily GitHub Actions CI/CD workflows (plus a 5-minute cron session-keepalive job) to split `.xlsx` reports to S3, and integrated SAP BTP CIS/Usage APIs across 71 subaccounts with SAP AI Core."
-          ],
-          "techStack": "Python, FastAPI, Pydantic, Playwright, Chromium, SAP BTP Cloud Foundry, S3 Object Store, GitHub Actions, OAuth2, REST APIs, SAP BTP CIS, Usage Data Management API, SAP AI Core, Databricks, Excel (.xlsx), Shell Scripting"
         }
       ]
     },
