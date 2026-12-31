@@ -11,16 +11,12 @@
     "linkedin": "https://www.linkedin.com/in/megha-agarwal2501/",
     "address": "B59 Swastik City, Opp. St. Jude's School, Jhansi, Uttar Pradesh, India 284001"
   },
-  "professionalSummary": "Senior Consultant with 11+ years of experience in designing, developing, and implementing scalable software solutions across Linux-based environments. Proven expertise in Python development and automation, SQL/PL-SQL, and CI/CD pipeline engineering using GitLab and Jenkins. Strong background in containerization with Docker, infrastructure automation, and production-grade scripting using Python, Shell, and Perl. Adept at collaborating with cross-functional teams to deliver high-quality, secure, and reliable systems while optimizing performance and deployment workflows. Recognized for problem-solving, ownership, and mentoring junior engineers.",
+  "professionalSummary": "Senior Software Engineer and Technical Lead with 11+ years of experience, focusing over the last 5 years on full-stack automation, cloud infrastructure, and enterprise web platforms across SAP BTP, GCP, and Linux environments. Proven expertise in building scalable Python microservices (Flask, FastAPI), Playwright browser automation, and SAPUI5 integrations, alongside Kubernetes orchestration, Docker containerization, and Infrastructure as Code (Terraform, Ansible). Adept at architecting CI/CD pipelines (Jenkins, GitHub Actions), automating datacenter provisioning, and optimizing cross-platform web applications while collaborating across Agile teams to deliver reliable, production-grade systems.",
   "keyAchievements": [
-    "<strong>Full-Stack Automation & Onboarding:</strong> Replaced weeks of manual SAP Concur setup by engineering a full-stack browser automation platform (Python, Flask, Playwright, SAPUI5) on SAP BTP Kyma, automating a 14-step enterprise onboarding workflow including S/4HANA setup, policies, and approval flows.",
-    "<strong>Kubernetes & CI/CD Orchestration:</strong> Enabled isolated, parallel customer onboarding runs by building a Kubernetes job dispatch system with ephemeral pods and Secrets-based MFA passing, alongside an end-to-end Jenkins integration across backend APIs and SAPUI5 dashboards.",
-    "<strong>Cloud Migration & Session Persistence:</strong> Led the backend migration from SAP Gardener to SAP BTP Kyma using Istio APIRule and ConfigMap-mounted secrets, while automating S/4HANA browser session persistence (`auth.json` K8s Secret) via GitHub Actions and Playwright.",
-    "<strong>Datacenter Provisioning Automation:</strong> Reduced multi-week Ariba datacenter buildouts on GCP to orchestrated Jenkins pipelines by building Python/Jinja2 automation to generate Terraform `.tfvars`, provision multi-site networking and KMS HSM keyrings, and author topology-aware `appcounts.cfg` files across 9 core products.",
-    "<strong>Headless BTP Cost Visibility Pipeline:</strong> Delivered automated usage and cost data from 71 subaccounts to Databricks by deploying a FastAPI microservice on SAP BTP Cloud Foundry, solving SAP 2FA persistence via S3 browser `storage_state()`, and scheduling daily GitHub Actions pipelines with a 5-minute session-keepalive cron.",
+    "<strong>Cloud & Enterprise Automation:</strong> Accelerated multi-environment provisioning and enterprise onboarding at HCL Tech by engineering full-stack Python/Playwright automation, Kubernetes job dispatch, and GCP datacenter IaC pipelines.",
+    "<strong>Test & Pipeline Efficiency:</strong> Reduced test execution cycles by 30% at Tech Mahindra by building modular Python automated testing frameworks and migrating legacy test beds into isolated Docker containers.",
     "<strong>Rendering Optimization:</strong> Eliminated deep layout lag at Fiserv by re-engineering a cross-team UX Tool from its architectural foundations, refactoring the internal UI Component Selector engine to mimic native Chrome Inspector performance.",
     "<strong>Data Pipeline Scalability:</strong> Spearheaded Agile product delivery for Morgan Stanley's reference data systems at Genpact, successfully processing high-volume transactional data pipelines for complex equity, options, and stock markets.",
-    "<strong>Test & Pipeline Efficiency:</strong> Reduced test execution cycles by 30% at Tech Mahindra by building modular Python automated testing frameworks and migrating legacy test beds into isolated Docker containers.",
     "<strong>SLA & KPI Management:</strong> Guaranteed 100% compliance on critical network capacity and performance reporting across 15 telecom circles for Bharti Airtel at Ericsson by optimizing complex SQL queries and automated Perl reporting scripts."
   ],
   "technicalSkills": [
@@ -54,33 +50,30 @@
         {
           "title": "SIL — System Integration Landscape (SAP Internal Tool)",
           "bullets": [
-            "Engineered a full-stack browser automation platform using Python, Flask, Playwright, and SAPUI5 to automate a 14-step SAP Concur enterprise onboarding workflow (S/4HANA setup, expense forms, policies, and approval workflows) on SAP BTP Kyma.",
-            "Designed and built a Kubernetes job dispatch system (`jobs_service.py`, `jobs_routes.py`, `k8s_client.py`) that offloads automation runs to ephemeral K8s pods, tracking status via pod annotations and passing MFA codes securely through Kubernetes Secrets.",
-            "Developed an end-to-end Jenkins CI/CD integration across backend services and SAPUI5 views (`TriggerJenkins.controller.js`, `TriggerJenkins.view.xml`) to trigger pipelines, poll job status, support parallel runs, and display live stage progress.",
-            "Implemented automated S/4HANA session persistence via GitHub Actions and Playwright (`auth.json` stored as a Kubernetes Secret) and extended JWT authentication to support SAP IAS token validation.",
-            "Migrated the backend from SAP Gardener to SAP BTP Kyma with Istio `Apirule.yaml` and ConfigMap-mounted secrets, built the Concur cleanup endpoint (`/1m1scenario/cleanup`), and authored the OpenAPI/Swagger API documentation."
+            "Engineered a full-stack browser automation platform using Python, Flask, Playwright, and SAPUI5 to automate a 14-step SAP Concur enterprise onboarding workflow on SAP BTP Kyma.",
+            "Designed a Kubernetes job dispatch system (`jobs_service.py`, `jobs_routes.py`, `k8s_client.py`) that offloads runs to ephemeral K8s pods, tracking status via annotations and passing MFA codes through Kubernetes Secrets.",
+            "Developed an end-to-end Jenkins CI/CD integration across backend services and SAPUI5 views to trigger pipelines, poll status, support parallel runs, and display live stage progress.",
+            "Migrated the backend from SAP Gardener to SAP BTP Kyma with Istio `Apirule.yaml`, automated S/4HANA session persistence (`auth.json` K8s Secret), extended JWT auth for SAP IAS, and authored OpenAPI/Swagger documentation."
           ],
           "techStack": "Python, Flask, Playwright, JavaScript, SAPUI5, Kubernetes, SAP BTP Kyma, Helm, Docker, GitHub Actions, JWT, IAS, REST APIs, GCP Artifact Registry, PyJWT, OpenAPI, Swagger"
         },
         {
           "title": "Ariba Datacenter Provisioning Automation (DC-Automation)",
           "bullets": [
-            "Developed an end-to-end automation framework to provision new Ariba datacenters on Google Cloud Platform (GCP), orchestrating multi-week manual buildouts through Jenkins pipelines.",
-            "Engineered Python scripts that consume datacenter-specific JSON configurations and render Jinja2 templates to generate Terraform `.tfvars` files, automating multi-site GCP networking (VPC, peering, VPN, BGP, DNS, firewalls, F5 load balancers) and IAM/KMS HSM keyring provisioning.",
-            "Built automated generation of Ariba application configuration files (`roles.cfg`, `tokenmap.cfg`, `cluster.cfg`, `appcounts.cfg`) for 9 core products using `genRolesCfgFromTemplateAndJson.py` and topology-aware `zone_count()` parsing.",
-            "Created 36 cookiecutter JSON input files for the `prodksapub` datacenter covering core Ariba services (Hadoop, HANA, Kafka, Cloudera, Splunk, Redis, PostgreSQL), including KMS vault service account tokenization and sizing updates.",
-            "Fixed instance IPs and host references in Kafka (`kafka_cs`, `kafka_ms`) and CDP Ansible playbooks/roles, and integrated with Ansible Tower for phased multi-stage playbook execution."
+            "Developed an end-to-end automation framework to provision new Ariba datacenters on GCP, orchestrating multi-week manual buildouts through Jenkins pipelines.",
+            "Engineered Python scripts that consume JSON configurations and render Jinja2 templates to generate Terraform `.tfvars` files, automating multi-site GCP networking and IAM/KMS HSM keyring provisioning.",
+            "Built automated generation of Ariba application configuration files (`roles.cfg`, `tokenmap.cfg`, `cluster.cfg`, `appcounts.cfg`) for 9 core products using topology-aware `zone_count()` parsing.",
+            "Created 36 cookiecutter JSON input files for the `prodksapub` datacenter covering core services (Hadoop, HANA, Kafka, Cloudera, Splunk, Redis, PostgreSQL) and fixed Ansible playbooks integrated with Ansible Tower."
           ],
           "techStack": "Python, Terraform, Ansible, Ansible Tower, GCP, Jenkins, Jinja2, JSON, KMS, Git, CI/CD Pipelines"
         },
         {
           "title": "BTP Cost Visibility & Waste Detection Pipeline",
           "bullets": [
-            "Designed and deployed a FastAPI microservice on SAP BTP Cloud Foundry (`/monthly-usage`, `/subaccount-usage`, `/accounts`) with `X-API-Key` auth and `VCAP_SERVICES` credential injection to feed usage and cost data to Databricks.",
-            "Engineered a headless Playwright + Chromium automation pipeline to navigate SAP Fiori (ICM), apply Global Account and date-range filters, handle warning dialogs, and export internal Excel cost reports without a public API.",
-            "Solved SAP 2FA and device-trust persistence in headless cloud tasks by storing full browser `storage_state()` (cookies, localStorage, and sessionStorage) in S3 and restoring it prior to execution.",
-            "Built a data processing pipeline (`upload.py`) and daily GitHub Actions CI/CD workflows (plus a 5-minute cron session-keepalive job) to deploy to Cloud Foundry, split `.xlsx` reports by month, and upload them to S3.",
-            "Integrated SAP BTP CIS and Usage Data Management APIs with OAuth2, retry logic (429/500/timeouts), and `ThreadPoolExecutor` parallel fan-out across 71 subaccounts, alongside SAP AI Core for OpenAI-compatible LLM capabilities."
+            "Designed and deployed a FastAPI microservice on SAP BTP Cloud Foundry with `X-API-Key` auth and `VCAP_SERVICES` injection to feed usage and cost data to Databricks.",
+            "Engineered a headless Playwright + Chromium pipeline to navigate SAP Fiori (ICM), apply filters, handle dialogs, and export internal Excel cost reports without a public API.",
+            "Solved SAP 2FA and device-trust persistence in headless cloud tasks by storing full browser `storage_state()` in S3 and restoring it prior to execution.",
+            "Built daily GitHub Actions CI/CD workflows (plus a 5-minute cron session-keepalive job) to split `.xlsx` reports to S3, and integrated SAP BTP CIS/Usage APIs across 71 subaccounts with SAP AI Core."
           ],
           "techStack": "Python, FastAPI, Pydantic, Playwright, Chromium, SAP BTP Cloud Foundry, S3 Object Store, GitHub Actions, OAuth2, REST APIs, SAP BTP CIS, Usage Data Management API, SAP AI Core, Databricks, Excel (.xlsx), Shell Scripting"
         }
@@ -124,9 +117,9 @@
         {
           "title": "Morgan Stanley - Pipeline in P2 and FID1",
           "bullets": [
-            "Delivered reference data vendor management and capital markets solutions for industry leaders including Morgan Stanley and GE Capital Markets.",
-            "Released and delivered scalable business solutions under Agile methodologies.",
-            "Built and maintained data pipelines supporting equity, options, and stock markets including funds, rights, and warrants."
+            "Delivered reference data vendor management solutions for Morgan Stanley and GE Capital Markets.",
+            "Released scalable business solutions under Agile methodologies.",
+            "Built and maintained data pipelines for equity, options, funds, rights, and warrants."
           ],
           "techStack": "Unix, Sybase, Oracle, Python, Shell Scripting, JIRA, Git, AutoSys, PuTTY"
         }
@@ -140,10 +133,9 @@
         {
           "title": "Elan - Report Generation",
           "bullets": [
-            "Developed and modified Perl programs to load data from source systems and generate study-specific datasets and extracts.",
-            "Conducted granular-level impact analysis for data and reporting changes.",
-            "Collaborated extensively with onshore counterparts on requirement gathering, analysis, and documentation.",
-            "Analyzed raw data, developed recommendations, and coordinated with Development, Operations, and QA support teams."
+            "Developed and modified Perl scripts to ingest source data and generate study-specific datasets.",
+            "Performed granular impact analysis and coordinated requirements with onshore teams.",
+            "Analyzed raw data to resolve issues across Development, Operations, and QA teams."
           ],
           "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Shell Scripting, Perl Automation"
         }
@@ -157,17 +149,17 @@
         {
           "title": "Tiger (Charging System), Telstra",
           "bullets": [
-            "Monitored the health check of IN networks in Malaysia (U Mobile) and Australia (Telstra), built in-house report automation using Perl scripting, and handled project development and maintenance."
+            "Monitored IN network health for U Mobile (Malaysia) and Telstra (Australia).",
+            "Built and maintained in-house Perl report automation scripts."
           ],
           "techStack": "Perl Scripting, Linux, Unix, Network Monitoring, Report Automation"
         },
         {
           "title": "Bharti Airtel, India",
           "bullets": [
-            "Responsible for delivering signed-off KPIs (CBS - Capacity Backup Report and MAPA - Management Accounting and Performance Analysis) across 15 circles.",
-            "Executed SQL queries to retrieve additional information from databases and updated/corrected data as per client requirements.",
-            "Performed data research, analysis, management, processing, error checking, and correction for Network Performance and Operations.",
-            "Handled escalations for Bharti Airtel regarding reporting and operational issues."
+            "Delivered signed-off KPIs (CBS and MAPA reports) across 15 telecom circles.",
+            "Executed SQL queries to retrieve, validate, and correct network performance data.",
+            "Managed data processing, error checks, and client reporting escalations."
           ],
           "techStack": "PyTest, Docker, Python Automation, Git, JIRA, Linux, Shell Scripting, Perl Automation, SQL"
         }
