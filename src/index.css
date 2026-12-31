@@ -103,8 +103,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 12px;
-  /* border-bottom: 1px solid #cbd5e1; */
+  padding: 4px 6px;
   background-color: #f1f5f9;
 }
 
