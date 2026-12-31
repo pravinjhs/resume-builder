@@ -90,7 +90,7 @@ export const ResumeViewer: React.FC = () => {
       180
     )}...`;
 
-    document.title = `${firstName}-title-${day}-${month}-${year}`;
+    document.title = `${firstName}-${resumeData?.headline?.title}-${day}-${month}-${year}`;
     setMeta("description", description);
     setMeta("robots", "index,follow,max-image-preview:large");
     setMeta("author", personName);
